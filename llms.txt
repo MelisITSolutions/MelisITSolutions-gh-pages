@@ -1,6 +1,6 @@
 # Melis IT Solutions
 
-> Melis IT Solutions is a Dutch IT company based in Dongen (postal code 5101 BJ, Noord-Brabant, Netherlands), serving Tilburg, Breda, Eindhoven, 's-Hertogenbosch (Den Bosch) and the wider Noord-Brabant region. It performs penetration tests (black box, grey box and white box, following PTES, OWASP WSTG and MITRE ATT&CK, with findings mapped to OWASP Top 10 and CWE and scored with CVSS), security assessments and red teaming, builds secure custom software, and offers custom IT and cybersecurity services. Founder Jeremy Melis is HTB Certified Penetration Testing Specialist (CPTS). The website is available in Dutch (/nl/) and English (/en/).
+> Melis IT Solutions is a Dutch IT company based in Dongen (postal code 5101 BJ, Noord-Brabant, Netherlands), serving Tilburg, Breda, Eindhoven, 's-Hertogenbosch (Den Bosch) and the wider Noord-Brabant region. It performs penetration tests (black box, grey box and white box, following PTES, OWASP WSTG and MITRE ATT&CK, with findings mapped to OWASP Top 10 and CWE and scored with CVSS), security assessments and red teaming, builds secure websites and custom software, and offers custom IT and cybersecurity services. Founder Jeremy Melis is HTB Certified Penetration Testing Specialist (CPTS). The website is available in Dutch (/nl/) and English (/en/).
 
 ## Services
 
@@ -10,6 +10,8 @@
 - [Maatwerkdiensten / Custom services](https://melisitsolutions.com/en/service/custom-services/): custom IT and cybersecurity services
 - [All-Active-IT (NL)](https://melisitsolutions.com/nl/service/all-active-it/): own product, attendance and member management for sports clubs (web, app coming); live from 11 January 2027, https://all-active-it.com/
 - [All-Active-IT (EN)](https://melisitsolutions.com/en/service/all-active-it/)
+- [Websites (NL)](https://melisitsolutions.com/nl/service/website/): fast, secure (mostly static) websites with basic SEO, checked by a pentester before launch; examples: https://tilburgkings.nl/, https://all-active-it.com/ and https://fainted-the-band.nl/
+- [Websites (EN)](https://melisitsolutions.com/en/service/website/)
 - [All services (NL)](https://melisitsolutions.com/nl/service/)
 
 ## About
