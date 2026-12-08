@@ -29,6 +29,7 @@
 ## Blog
 
 - [Blog overview (NL)](https://melisitsolutions.com/nl/blog/)
+- [De verschillende type hackers (NL)](https://melisitsolutions.com/nl/blog/types-of-hackers/): white-hat, gray-hat en black-hat hackers, vijf type aanvallers (script kiddies, insider threats, hacktivisten, criminele groepen, statelijke actoren) en hoe u zich beschermt
 - [CVSS uitgelegd: hoe ernstig is een kwetsbaarheid? (NL)](https://melisitsolutions.com/nl/blog/cvss/)
 - [Je wachtwoord is zo sterk als je wachtwoordbeleid (NL)](https://melisitsolutions.com/nl/blog/password-policy/)
 - [PHP2Shell: wat betekent dit kritieke PHP-lek voor uw website? (NL)](https://melisitsolutions.com/nl/blog/php2shell/)
