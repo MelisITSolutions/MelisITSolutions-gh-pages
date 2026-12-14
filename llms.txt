@@ -1,38 +1,69 @@
 # Melis IT Solutions
 
-> Melis IT Solutions is a Dutch IT company based in Dongen (postal code 5101 BJ, Noord-Brabant, Netherlands), serving Tilburg, Breda, Eindhoven, 's-Hertogenbosch (Den Bosch) and the wider Noord-Brabant region. It performs penetration tests (black box, grey box and white box, following PTES, OWASP WSTG and MITRE ATT&CK, with findings mapped to OWASP Top 10 and CWE and scored with CVSS), security assessments and red teaming, builds secure websites and custom software, and offers custom IT and cybersecurity services. Founder Jeremy Melis is HTB Certified Penetration Testing Specialist (CPTS). The website is available in Dutch (/nl/) and English (/en/).
+> Melis IT Solutions is a Dutch penetration testing and IT security company based in Dongen, near Tilburg (Noord-Brabant), working for organisations throughout the Netherlands. It performs penetration tests, security assessments and red teaming, and builds secure websites and custom software. Pentests are carried out by founder Jeremy Melis, HTB Certified Penetration Testing Specialist (CPTS).
+
+Melis IT Solutions voert pentesten (penetratietesten), security assessments en red teaming uit voor organisaties in heel Nederland, vanuit Dongen bij Tilburg. Daarnaast bouwt het bedrijf veilige websites en maatwerk software.
+
+Key facts:
+
+- Founder and pentester: Jeremy Melis, HTB CPTS (verifiable through Credly)
+- Location: Dongen, 5101 BJ, Noord-Brabant, the Netherlands
+- Service area: the whole of the Netherlands, including Tilburg, Breda, Eindhoven and 's-Hertogenbosch (Den Bosch)
+- Chamber of Commerce (KvK) number: 93019238
+- Contact: contact@melisitsolutions.com
+- Languages: Dutch (/nl/) and English (/en/); every page exists in both under the same path
+- Pentest scope: web applications, websites and APIs, internal networks including Active Directory, and external infrastructure
+- Pentest types: black box, grey box and white box
+- Pentest standards: PTES, OWASP WSTG and MITRE ATT&CK; findings are mapped to the OWASP Top 10 and CWE and scored with CVSS
+- Pentest deliverables: a report with findings ranked by risk, concrete advice per finding, a management summary in plain language and a debrief
+
+Common questions:
+
+- What does a pentest cost? It depends on the number and complexity of the applications and systems and on the depth of the test. The scope is defined together in a no-obligation call, so the cost is known in advance.
+- Does Melis IT Solutions work outside Noord-Brabant? Yes, throughout the Netherlands. Systems reachable from the internet are tested remotely; internal network tests can take place on site.
+- Does a pentest help with NIS2 / the Dutch Cybersecurity Act (Cyberbeveiligingswet)? Yes, as part of a wider approach. The law does not require a standard yearly pentest, but organisations it covers must assess whether their security measures are effective.
+- Is a pentest mandatory for ISO 27001? Not literally. A pentest report is useful evidence for controls A.8.8 (technical vulnerabilities) and A.8.29 (security testing in development and acceptance).
 
 ## Services
 
-- [Pentest (NL)](https://melisitsolutions.com/nl/service/pentest/): penetration tests that simulate realistic attacks on web applications, internal networks and external infrastructure
-- [Pentest (EN)](https://melisitsolutions.com/en/service/pentest/)
-- [Programmeren / Programming](https://melisitsolutions.com/en/service/software-development/): secure, scalable custom software
-- [Maatwerkdiensten / Custom services](https://melisitsolutions.com/en/service/custom-services/): custom IT and cybersecurity services
-- [All-Active-IT (NL)](https://melisitsolutions.com/nl/service/all-active-it/): own product, attendance and member management for sports clubs (web, app coming); live from 11 January 2027, https://all-active-it.com/
-- [All-Active-IT (EN)](https://melisitsolutions.com/en/service/all-active-it/)
-- [Websites (NL)](https://melisitsolutions.com/nl/service/website/): fast, secure (mostly static) websites with basic SEO, checked by a pentester before launch; examples: https://tilburgkings.nl/, https://all-active-it.com/ and https://fainted-the-band.nl/
-- [Websites (EN)](https://melisitsolutions.com/en/service/website/)
-- [All services (NL)](https://melisitsolutions.com/nl/service/)
+- [Pentest (NL)](https://melisitsolutions.com/nl/service/pentest/): penetratietest van webapplicaties, interne netwerken en externe infrastructuur, met werkwijze, rapportage en veelgestelde vragen
+- [Pentest (EN)](https://melisitsolutions.com/en/service/pentest/): penetration testing of web applications, internal networks and external infrastructure, with approach, reporting and frequently asked questions
+- [Websites (NL)](https://melisitsolutions.com/nl/service/website/): snelle, veilige en vindbare websites, voor livegang gecontroleerd door een pentester
+- [Websites (EN)](https://melisitsolutions.com/en/service/website/): fast, secure, mostly static websites, checked by a pentester before launch; examples: https://tilburgkings.nl/, https://all-active-it.com/ and https://fainted-the-band.nl/
+- [Programmeren (NL)](https://melisitsolutions.com/nl/service/software-development/): veilige en schaalbare software op maat
+- [Programming (EN)](https://melisitsolutions.com/en/service/software-development/): secure, scalable custom software
+- [Maatwerkdiensten (NL)](https://melisitsolutions.com/nl/service/custom-services/): IT- en cybersecurityhulp voor bedrijven die niet weten waar ze moeten beginnen
+- [Custom services (EN)](https://melisitsolutions.com/en/service/custom-services/): IT and cybersecurity help for businesses that aren't sure where to start
+- [All-Active-IT (NL)](https://melisitsolutions.com/nl/service/all-active-it/): eigen platform voor sportclubs: aan- en afmelden, aanwezigheid en ledenbeheer; live vanaf 11 januari 2027
+- [All-Active-IT (EN)](https://melisitsolutions.com/en/service/all-active-it/): own platform for sports clubs: sign-ups, attendance and member management; live from 11 January 2027, https://all-active-it.com/
 
 ## About
 
-- [Certifications](https://melisitsolutions.com/en/certifications/): HTB CPTS and other certifications
-- [Contact](https://melisitsolutions.com/nl/contact/): contact@melisitsolutions.com
+- [Certificeringen (NL)](https://melisitsolutions.com/nl/certifications/): HTB CPTS en andere certificeringen, met verificatielink
+- [Certifications (EN)](https://melisitsolutions.com/en/certifications/): HTB CPTS and other certifications, with verification link
+- [Contact (NL)](https://melisitsolutions.com/nl/contact/): plan een vrijblijvend gesprek
+- [Contact (EN)](https://melisitsolutions.com/en/contact/): schedule a no-obligation call
 
 ## Tools
 
+- [CVSS 3.1 & 4.0-calculator (NL)](https://melisitsolutions.com/nl/tools/cvss/): gratis CVSS-basisscore berekenen, met deelbare link
 - [CVSS 3.1 & 4.0 calculator (EN)](https://melisitsolutions.com/en/tools/cvss/): free CVSS v3.1 and v4.0 base score calculator; shareable links like https://melisitsolutions.com/tools/CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-- [CVSS 3.1 & 4.0-calculator (NL)](https://melisitsolutions.com/nl/tools/cvss/)
-- [IT & cybersecurity glossary (EN)](https://melisitsolutions.com/en/tools/glossary/): searchable list of IT and cybersecurity terms (programming language, scripting language, Python, API, DNS, vulnerability, exploit, XSS, hash, encryption, ...) with short explanations and links to in-depth blog chapters
-- [Begrippenlijst IT & cybersecurity (NL)](https://melisitsolutions.com/nl/tools/glossary/)
+- [Begrippenlijst IT & cybersecurity (NL)](https://melisitsolutions.com/nl/tools/glossary/): IT- en securitybegrippen in het kort uitgelegd, met links naar de blogs
+- [IT & cybersecurity glossary (EN)](https://melisitsolutions.com/en/tools/glossary/): searchable list of IT and security terms (API, DNS, vulnerability, exploit, XSS, hash, encryption, ...) with short explanations and links to in-depth blog chapters
 
 ## Blog
 
-- [Blog overview (NL)](https://melisitsolutions.com/nl/blog/)
 - [De verschillende type hackers (NL)](https://melisitsolutions.com/nl/blog/types-of-hackers/): white-hat, gray-hat en black-hat hackers, vijf type aanvallers (script kiddies, insider threats, hacktivisten, criminele groepen, statelijke actoren) en hoe u zich beschermt
-- [CVSS uitgelegd: hoe ernstig is een kwetsbaarheid? (NL)](https://melisitsolutions.com/nl/blog/cvss/)
-- [Je wachtwoord is zo sterk als je wachtwoordbeleid (NL)](https://melisitsolutions.com/nl/blog/password-policy/)
-- [PHP2Shell: wat betekent dit kritieke PHP-lek voor uw website? (NL)](https://melisitsolutions.com/nl/blog/php2shell/)
-- [Cyberbeveiligingswet artikel 71 & 72 en pentesten (NL)](https://melisitsolutions.com/nl/blog/CBW/)
-- [De beveiligingsvoordelen van statische websites (NL)](https://melisitsolutions.com/nl/blog/Static/)
-- [Reflected XSS gemeente Eindhoven (NL)](https://melisitsolutions.com/nl/blog/XSS_Eindhoven/)
+- [The different types of hackers (EN)](https://melisitsolutions.com/en/blog/types-of-hackers/): from white-hat to state actor: what they want, the scale they operate at and how to protect your business
+- [CVSS uitgelegd: hoe ernstig is een kwetsbaarheid? (NL)](https://melisitsolutions.com/nl/blog/cvss/): hoe een CVSS 3.1-score wordt berekend, met voorbeelden zoals Log4Shell en Heartbleed
+- [CVSS explained: how severe is a vulnerability? (EN)](https://melisitsolutions.com/en/blog/cvss/): how a CVSS 3.1 score is calculated, with examples like Log4Shell and Heartbleed
+- [Je wachtwoord is zo sterk als je wachtwoordbeleid (NL)](https://melisitsolutions.com/nl/blog/password-policy/): hoe aanvallers wachtwoorden achterhalen en hoe een goed wachtwoordbeleid volgens NIST eruitziet
+- [Your password is only as strong as your password policy (EN)](https://melisitsolutions.com/en/blog/password-policy/): how attackers find out passwords and what a good password policy following NIST looks like
+- [PHP2Shell: wat betekent dit kritieke PHP-lek voor uw website? (NL)](https://melisitsolutions.com/nl/blog/php2shell/): CVE-2026-109618 en CVE-2026-109619: wie loopt risico, welke versies lossen het op en wat moet u doen
+- [PHP2Shell: what does this critical PHP flaw mean for your website? (EN)](https://melisitsolutions.com/en/blog/php2shell/): CVE-2026-109618 and CVE-2026-109619: who is at risk, which versions fix it and what to do
+- [Artikelen 71 & 72 Cyberbeveiligingswet en pentesten (NL)](https://melisitsolutions.com/nl/blog/CBW/): wat de Nederlandse uitwerking van NIS2 betekent voor toezicht, beveiligingsscans en pentesten
+- [Articles 71 & 72 of the Dutch Cybersecurity Act and pentesting (EN)](https://melisitsolutions.com/en/blog/CBW/): what the Dutch implementation of NIS2 means for supervision, security scans and pentests
+- [De beveiligingsvoordelen van statische websites (NL)](https://melisitsolutions.com/nl/blog/Static/): statische websites vergeleken met dynamische websites en CMS-systemen zoals WordPress
+- [Extra security of static websites (EN)](https://melisitsolutions.com/en/blog/Static/): static websites compared to dynamic websites and CMS platforms like WordPress
+- [Reflected XSS gemeente Eindhoven (NL)](https://melisitsolutions.com/nl/blog/XSS_Eindhoven/): write-up van een eigen bevinding op een website van de gemeente Eindhoven
+- [Reflected XSS Municipality of Eindhoven (EN)](https://melisitsolutions.com/en/blog/XSS_Eindhoven/): write-up of our own finding on a website of the municipality of Eindhoven
