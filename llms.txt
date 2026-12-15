@@ -53,6 +53,8 @@ Common questions:
 
 ## Blog
 
+- [2026 Unpatched: de gevaarlijkste kwetsbaarheden van het jaar (NL)](https://melisitsolutions.com/nl/blog/unpatched-2026/): jaaroverzicht met cijfers van NVD en CISA en een top 5: cPanel, PHP2Shell, Citrix NetScaler, WP2Shell en TanStack
+- [2026 Unpatched: the most dangerous vulnerabilities of the year (EN)](https://melisitsolutions.com/en/blog/unpatched-2026/): year in review with NVD and CISA figures and a top 5: cPanel, PHP2Shell, Citrix NetScaler, WP2Shell and TanStack
 - [De verschillende type hackers (NL)](https://melisitsolutions.com/nl/blog/types-of-hackers/): white-hat, gray-hat en black-hat hackers, vijf type aanvallers (script kiddies, insider threats, hacktivisten, criminele groepen, statelijke actoren) en hoe u zich beschermt
 - [The different types of hackers (EN)](https://melisitsolutions.com/en/blog/types-of-hackers/): from white-hat to state actor: what they want, the scale they operate at and how to protect your business
 - [CVSS uitgelegd: hoe ernstig is een kwetsbaarheid? (NL)](https://melisitsolutions.com/nl/blog/cvss/): hoe een CVSS 3.1-score wordt berekend, met voorbeelden zoals Log4Shell en Heartbleed
