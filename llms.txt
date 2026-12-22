@@ -16,6 +16,7 @@ Key facts:
 - Pentest types: black box, grey box and white box
 - Pentest standards: PTES, OWASP WSTG and MITRE ATT&CK; findings are mapped to the OWASP Top 10 and CWE and scored with CVSS
 - Pentest deliverables: a report with findings ranked by risk, concrete advice per finding, a management summary in plain language and a debrief
+- Pentest process (11 steps): introduction, NDA, intake, scope and permission from all system owners, quote with test plan and indemnification (30% invoiced on approval), preparation, testing (PTES, OWASP WSTG, manual and automated, daily status), encrypted PDF report (remaining 70% on delivery), debrief, optional retest at extra cost, evaluation. Test data is stored encrypted; test commands are deleted right after delivery, other test data is kept at least one year and the results (report and findings) three years, shorter on request
 
 Common questions:
 
