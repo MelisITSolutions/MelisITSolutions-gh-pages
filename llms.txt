@@ -55,6 +55,8 @@ Common questions:
 
 ## Blog
 
+- [Veilig 2027! Vijf goede voornemens voor uw bedrijf (NL)](https://melisitsolutions.com/nl/blog/happy-2027/): een test met vijf vragen en vijf haalbare voornemens: systemen in kaart, een vaste updatedag, uw hostingpartij bellen, een back-up terugzetten en een terugbelregel
+- [Have a safe 2027! Five resolutions for your business (EN)](https://melisitsolutions.com/en/blog/happy-2027/): a five-question test and five achievable resolutions: map your systems, a fixed update day, call your hosting provider, restore a backup and a call-back rule
 - [2026 Unpatched: de gevaarlijkste kwetsbaarheden van het jaar (NL)](https://melisitsolutions.com/nl/blog/unpatched-2026/): jaaroverzicht met cijfers van NVD en CISA en een top 5: cPanel, PHP2Shell, Citrix NetScaler, WP2Shell en TanStack
 - [2026 Unpatched: the most dangerous vulnerabilities of the year (EN)](https://melisitsolutions.com/en/blog/unpatched-2026/): year in review with NVD and CISA figures and a top 5: cPanel, PHP2Shell, Citrix NetScaler, WP2Shell and TanStack
 - [De verschillende type hackers (NL)](https://melisitsolutions.com/nl/blog/types-of-hackers/): white-hat, gray-hat en black-hat hackers, vijf type aanvallers (script kiddies, insider threats, hacktivisten, criminele groepen, statelijke actoren) en hoe u zich beschermt
